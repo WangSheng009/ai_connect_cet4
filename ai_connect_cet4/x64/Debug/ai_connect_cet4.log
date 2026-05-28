@@ -1,0 +1,131 @@
+﻿  ai_connect_cet4.cpp
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(16,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(52,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(71,29): error C3688: 文本后缀“銆戝拰銆”无效；未找到文文本运算符或文本运算符模板“operator """"銆戝拰銆”
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(71,114): error C2001: 常量中有换行符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(72,5): error C2143: 语法错误: 缺少“)”(在“return”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(71,18): error C3861: “getAIReply”: 找不到标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(72,5): error C2143: 语法错误: 缺少“;”(在“return”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(113,17): error C2001: 常量中有换行符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(130,55): error C3872: “0xe15f”: 此字符不允许在标识符中使用
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(132,59): error C2017: 非法的转义序列
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(132,61): error C2001: 常量中有换行符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(139,59): error C2017: 非法的转义序列
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(139,61): error C2001: 常量中有换行符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(105,66): error C2039: "getSentence": 不是 "Word" 的成员
+  (编译源文件“ai_connect_cet4.cpp”)
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(75,7):
+      参见“Word”的声明
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(114,9): error C2146: 语法错误: 缺少“;”(在标识符“string”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(114,23): error C3861: “getAIReply”: 找不到标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(130,55): error C2146: 语法错误: 缺少“;”(在标识符“杈撳叆涓枃锛”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(130,55): error C2065: “杈撳叆涓枃锛”: 未声明的标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(132,60): error C2146: 语法错误: 缺少“;”(在标识符“n”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(132,60): error C2065: “n”: 未声明的标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(132,61): error C2143: 语法错误: 缺少“;”(在“字符串”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(133,9): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(137,55): error C2146: 语法错误: 缺少“;”(在标识符“杈撳叆鑻辨枃锛”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(137,55): error C2065: “杈撳叆鑻辨枃锛”: 未声明的标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(139,60): error C2146: 语法错误: 缺少“;”(在标识符“n”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(139,60): error C2065: “n”: 未声明的标识符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(139,61): error C2143: 语法错误: 缺少“;”(在“字符串”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(140,9): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(150,17): error C2001: 常量中有换行符
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\json.hpp(151,9): error C2146: 语法错误: 缺少“;”(在标识符“cin”的前面)
+  (编译源文件“ai_connect_cet4.cpp”)
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(12,14): error C2065: “nlohmann”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(12,14): error C7510: “json”: 类型 从属名称的使用必须以“typename”为前缀
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(14,14): error C2374: “API_KEY”: 重定义；多次初始化
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(12,14):
+      参见“API_KEY”的声明
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(54,5): error C2065: “json”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(54,10): error C2146: 语法错误: 缺少“;”(在标识符“body”的前面)
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(54,10): error C2065: “body”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(55,5): error C2065: “body”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(56,5): error C2065: “body”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(57,19): error C2065: “body”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(62,9): error C2065: “json”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(62,14): error C2146: 语法错误: 缺少“;”(在标识符“j”的前面)
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(62,14): error C2065: “j”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(62,18): error C2653: “json”: 不是类或命名空间名称
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(62,24): error C3861: “parse”: 找不到标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(63,16): error C2065: “j”: 未声明的标识符
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(70,6): error C2084: 函数“bool aiJudge(const std::string &,const std::string &)”已有主体
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(69,6):
+      参见“aiJudge”的前一个定义
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(77,7): error C2011: “Word”:“class”类型重定义
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(75,7):
+      参见“Word”的声明
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(95,7): error C2011: “WordBook”:“class”类型重定义
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(88,7):
+      参见“WordBook”的声明
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(172,5): error C2084: 函数“int main(void)”已有主体
+      D:\ai_connect_cet4\ai_connect_cet4\json.hpp(144,5):
+      参见“main”的前一个定义
+  
+D:\ai_connect_cet4\ai_connect_cet4\ai_connect_cet4.cpp(174,14): error C2079: “wb”使用未定义的 class“WordBook”
